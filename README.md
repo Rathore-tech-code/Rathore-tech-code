@@ -3,21 +3,13 @@
 
   <br /><br />
 
-  <a href="https://www.linkedin.com/in/tanishq-raj-v-rathore-7430332b1">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=9aa8ff" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://codeforces.com/profile/tanishqrathore_07">
-    <img src="https://img.shields.io/badge/Codeforces-Expert%20%C2%B7%201608-0d1117?style=flat-square&logo=codeforces&logoColor=9aa8ff" alt="Codeforces" />
-  </a>
-  &nbsp;
-  <a href="https://leetcode.com/u/Rathore_143/">
-    <img src="https://img.shields.io/badge/LeetCode-Knight%20%C2%B7%201880-0d1117?style=flat-square&logo=leetcode&logoColor=f6b36b" alt="LeetCode" />
-  </a>
-  &nbsp;
-  <a href="https://www.codechef.com/users/rathore_07">
-    <img src="https://img.shields.io/badge/CodeChef-3%E2%98%85%20%C2%B7%201613-0d1117?style=flat-square&logo=codechef&logoColor=e6edf3" alt="CodeChef" />
-  </a>
+<a href="https://www.linkedin.com/in/tanishq-raj-v-rathore-7430332b1">LinkedIn</a>
+&nbsp;·&nbsp;
+<a href="https://codeforces.com/profile/tanishqrathore_07">Codeforces (Expert · 1608)</a>
+&nbsp;·&nbsp;
+<a href="https://leetcode.com/u/Rathore_143/">LeetCode (Knight · 1880)</a>
+&nbsp;·&nbsp;
+<a href="https://www.codechef.com/users/rathore_07">CodeChef (3★ · 1613)</a>
 </div>
 
 <br />
